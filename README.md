@@ -2,30 +2,8 @@
 
 This repository documents running [OneSLAM](https://github.com/arcadelab/OneSLAM)
 (Teufel et al., IJCARS 2024) on a hand-held video of a watermelon — a scene
-outside every domain the original paper evaluates.
+outside domain the original paper evaluates.
 
-The point is not the reconstruction itself. It is what had to be discovered to
-get one, and what the pipeline does not tell you along the way.
-
-## Summary of findings
-
-1. **Point sampler choice decides whether the run is viable at all.** On this
-   sequence, SIFT sampling fails in both localization configurations — producing
-   either a trajectory with 65 out-and-back teleports, or a hard `g2o` Cholesky
-   failure at 94% of frames. UNIFORM sampling at the identical point budget is
-   stable.
-2. **Point count does not rank reconstruction quality.** The broken SIFT run
-   produced 17,972 points; the stable UNIFORM run produced 19,384. Ranking by
-   map size alone would not separate them.
-3. **`--update_localized_pose` injects isolated pose outliers without corrupting
-   the map.** One keyframe jumps ~178x the median step and returns; the map is
-   unchanged to within 2 points.
-4. **Results are not reproducible under a fixed seed.** Three runs with identical
-   arguments and `seed=42` produced 19,380 / 19,384 / 19,391 points, with maximum
-   per-pose divergence of 0.27–0.75 against a median inter-keyframe step of ~0.18.
-5. **`run_slam.py` records timing but not configuration.** A completed experiment
-   directory contains no record of the arguments that produced it. A patch fixing
-   this is in [`patches/`](patches/).
 
 ## The sequence
 
