@@ -1,0 +1,12 @@
+# UCR HPCC, Rocky Linux 8.10, NVIDIA A100 80GB
+# Modules required for OneSLAM (excluding site auto-loads):
+
+gcc/9.2.1
+cuda/11.8
+cmake/3.27.1
+
+# Saved as a collection:
+#   module load gcc/9.2.1 cuda/11.8 cmake/3.27.1
+#   module save oneslam
+# Restore with:
+#   module restore oneslam

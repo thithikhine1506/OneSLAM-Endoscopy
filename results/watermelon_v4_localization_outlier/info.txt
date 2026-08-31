@@ -1,0 +1,4 @@
+Dataset path ../data/watermelon
+Update FPS: 0.8560179066448943
+Tracking FPS: 3.353259116116422
+Mapping FPS: 0.10283397986556878
