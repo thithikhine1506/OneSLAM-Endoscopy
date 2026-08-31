@@ -11,8 +11,7 @@ Hand-held iPhone video of a watermelon, filmed by the author. 991 frames at
 30 fps, 720x1280 (portrait). Matte, evenly textured rind with a repetitive
 stripe pattern — no specular highlights of the kind found on tissue.
 
-Assumed intrinsics (no calibration was performed; see
-[Limitations](#limitations)):
+Assumed intrinsics 
 
 ```json
 {"fx": 960.0, "fy": 960.0, "cx": 360.0, "cy": 640.0, "fps": 30}
